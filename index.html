@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITC | International Tea Committee Portal</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        :root {
+            --primary-tea: #2d5a27;
+            --light-leaf: #8eb057;
+            --earth: #f4f1ea;
+            --white: #ffffff;
+            --accent: #0078d4; /* SharePoint Blue */
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
+        }
+
+        body { 
+            background-color: var(--earth); 
+            height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            color: #333;
+            background-image: radial-gradient(circle at 10% 20%, rgba(45, 90, 39, 0.05) 0%, transparent 20%),
+                              radial-gradient(circle at 90% 80%, rgba(142, 176, 87, 0.05) 0%, transparent 20%);
+        }
+
+        .portal-card {
+            background: white;
+            width: 100%;
+            max-width: 500px;
+            padding: 50px 40px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            text-align: center;
+            border: 1px solid rgba(0,0,0,0.05);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo-area {
+            margin-bottom: 30px;
+        }
+
+        .logo-icon {
+            font-size: 3.5rem;
+            color: var(--primary-tea);
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: var(--primary-tea);
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .sharepoint-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent);
+            color: white;
+            padding: 18px 36px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 20px rgba(0, 120, 212, 0.25);
+            width: 100%;
+        }
+
+        .sharepoint-btn:hover {
+            transform: translateY(-3px);
+            background: #005a9e;
+            box-shadow: 0 12px 25px rgba(0, 120, 212, 0.35);
+        }
+
+        .sharepoint-btn i {
+            margin-right: 12px;
+            font-size: 1.3rem;
+        }
+
+        .path-hint {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-card">
+        <div class="logo-area">
+            <div class="logo-icon">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <h1>ITC Collaboration Hub</h1>
+            <p>Access the official International Tea Committee shared directory and resources on SharePoint.</p>
+        </div>
+
+        <!-- Updated Link with full token -->
+        <a href="https://tridentlk-my.sharepoint.com/:f:/g/personal/bishan_trident_lk/IgAlqVcV9RRqTaAp8qYChvVJAaK-bxk3UbQglSh-id8nH1o" 
+           class="sharepoint-btn" target="_blank">
+            <i class="fas fa-folder-open"></i> Open Sharefolder
+        </a>
+
+        <div class="path-hint">
+            <i class="fas fa-info-circle"></i>
+            Verified SharePoint Directory
+        </div>
+    </div>
+
+</body>
+</html>
